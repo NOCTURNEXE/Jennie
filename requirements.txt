@@ -1,0 +1,20 @@
+# Core Dependencies
+flask==3.0.0
+gunicorn==21.2.0
+waitress==3.0.0
+
+# AI/ML Libraries - Windows Compatible
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.36.0
+diffusers>=0.25.0
+accelerate>=0.25.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Utilities
+numpy>=1.24.0
+requests>=2.31.0
+edge-tts>=6.1.12
+yt-dlp>=2024.8.1
